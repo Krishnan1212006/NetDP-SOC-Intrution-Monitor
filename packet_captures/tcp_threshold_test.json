@@ -1,6 +1,0 @@
-{ "proto":"TCP", "src_addr":"198.51.100.25", "msg":"TCP threshold test 1" }
-{ "proto":"TCP", "src_addr":"198.51.100.25", "msg":"TCP threshold test 2" }
-{ "proto":"TCP", "src_addr":"198.51.100.25", "msg":"TCP threshold test 3" }
-{ "proto":"TCP", "src_addr":"198.51.100.25", "msg":"TCP threshold test 4" }
-{ "proto":"TCP", "src_addr":"198.51.100.25", "msg":"TCP threshold test 5" }
-

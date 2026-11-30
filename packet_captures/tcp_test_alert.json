@@ -1,1 +1,0 @@
-{ "timestamp": "2026-11-29T19:00:00", "proto": "TCP", "src_addr": "198.51.100.25", "dst_addr": "192.0.2.10", "rule": "1:1000002:1", "action": "allow", "msg": "Sentinel TCP Test Alert", "class": "attempted-recon" }

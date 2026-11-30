@@ -1,19 +1,34 @@
+
 # Python
+__pycache__/
+*.py[cod]
 .venv/
 venv/
-__pycache__/
-*.pyc
 
-# Node / Frontend
+# Node.js
 node_modules/
-frontend/node_modules/
-frontend/dist/
-.vite/
+dist/
 
-# Compiled upstream Snort sources & build trees (large binaries)
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and packet captures
+logs/*
+packet_captures/*
+*.pcap
+*.pcapng
+
+# IDE files
+.vscode/
+.idea/
+
+# Snort and DAQ build sources
 snort3/
 libdaq/
 
-# System & editor files
-.DS_Store
-*.swp
+# Temporary files
+*.tmp
+*.bak
+
