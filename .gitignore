@@ -9,6 +9,14 @@ venv/
 node_modules/
 dist/
 
+# Frontend build files
+frontend/dist/
+.vite/
+
+# System and editor files
+.DS_Store
+*.swp
+
 # Environment variables and secrets
 .env
 .env.*
