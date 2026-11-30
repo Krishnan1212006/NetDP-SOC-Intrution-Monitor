@@ -1,0 +1,2 @@
+Sentinel - Linux Learning Notes
+Learning Linux for cybersecurity and IDS development

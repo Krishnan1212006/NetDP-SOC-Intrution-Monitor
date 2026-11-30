@@ -1,0 +1,4 @@
+{ "timestamp" : "11/22-16:03:59.825496", "pkt_num" : 1, "proto" : "ICMP", "src_addr" : "127.0.0.1", "dst_addr" : "127.0.0.1", "rule" : "1:1000001:1", "action" : "allow", "msg" : "Sentinel ICMP Echo Request Detected", "class" : "none" }
+{ "timestamp" : "11/22-16:04:00.849090", "pkt_num" : 3, "proto" : "ICMP", "src_addr" : "127.0.0.1", "dst_addr" : "127.0.0.1", "rule" : "1:1000001:1", "action" : "allow", "msg" : "Sentinel ICMP Echo Request Detected", "class" : "none" }
+{ "timestamp" : "11/22-16:04:01.873312", "pkt_num" : 5, "proto" : "ICMP", "src_addr" : "127.0.0.1", "dst_addr" : "127.0.0.1", "rule" : "1:1000001:1", "action" : "allow", "msg" : "Sentinel ICMP Echo Request Detected", "class" : "none" }
+{ "timestamp" : "11/22-16:04:02.897059", "pkt_num" : 7, "proto" : "ICMP", "src_addr" : "127.0.0.1", "dst_addr" : "127.0.0.1", "rule" : "1:1000001:1", "action" : "allow", "msg" : "Sentinel ICMP Echo Request Detected", "class" : "none" }

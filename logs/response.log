@@ -1,0 +1,19 @@
+===== Sentinel Dry-Run Started: 2026-11-29 14:07:37 =====
+===== Sentinel Dry-Run Finished: 2026-11-29 14:07:37 =====
+===== Sentinel Dry-Run Started: 2026-11-29 14:09:59 =====
+[WHITELIST] 127.0.0.1 | Ignored | ICMP
+[WHITELIST] 127.0.0.1 | Ignored | ICMP
+[WHITELIST] 127.0.0.1 | Ignored | ICMP
+[WHITELIST] 127.0.0.1 | Ignored | ICMP
+===== Sentinel Dry-Run Finished: 2026-11-29 14:09:59 =====
+===== Sentinel Dry-Run Started: 2026-11-29 14:16:39 =====
+[DRY-RUN] Candidate=198.51.100.25 | Protocol=TCP | Alert=Sentinel TCP Test Alert | No block performed
+===== Sentinel Dry-Run Finished: 2026-11-29 14:16:39 =====
+===== Sentinel Threshold Dry-Run: 2026-11-29 14:23:56 =====
+[COUNT] 198.51.100.25 | TCP alerts=1/5
+[COUNT] 198.51.100.25 | TCP alerts=2/5
+[COUNT] 198.51.100.25 | TCP alerts=3/5
+[COUNT] 198.51.100.25 | TCP alerts=4/5
+[COUNT] 198.51.100.25 | TCP alerts=5/5
+[DRY-RUN] Threshold reached for 198.51.100.25 | 5 alerts | TCP threshold test 5 | No block performed
+===== Sentinel Threshold Dry-Run Finished: 2026-11-29 14:23:56 =====
